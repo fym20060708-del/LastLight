@@ -1,0 +1,272 @@
+{
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "speaker": "Serena",
+  "count": 53,
+  "records": {
+    "intro_0": {
+      "sha256": "0e412053cab6b9f0706187a4d821e6c38fe5566d7670fe8c14fc82f72358cfb5",
+      "seconds": 11.417,
+      "sample_rate": 24000
+    },
+    "intro_1": {
+      "sha256": "c9e0ed715a2c8bde305d37f78c7f05da6ad1b704922cc907aaad73d0f50846e6",
+      "seconds": 11.897,
+      "sample_rate": 24000
+    },
+    "intro_2": {
+      "sha256": "c26021dbf1e4ee88649d2b22daf76f1bc17ac68f8a48ea2228a8018c85e4586a",
+      "seconds": 7.017,
+      "sample_rate": 24000
+    },
+    "intro_3": {
+      "sha256": "55847e5fbf737a192979299c58c1f84fa40407e79aa943fd39926ecbb16996ff",
+      "seconds": 10.137,
+      "sample_rate": 24000
+    },
+    "intro_4": {
+      "sha256": "deb5c6c7029c23aea6b891bc38f14d4ce558a8e59b6e20e1d62177011a0de524",
+      "seconds": 8.72,
+      "sample_rate": 24000
+    },
+    "radio_0": {
+      "sha256": "8524890ef1c59b712dd444d3a428f5ee260a027b5e353f3ccc0fd4892d976fdd",
+      "seconds": 8.96,
+      "sample_rate": 24000
+    },
+    "radio_3": {
+      "sha256": "fc32435854716c94d4ee804c17bf72ff1f130e5f75b61f9f0aef25169fd9cf3c",
+      "seconds": 4.16,
+      "sample_rate": 24000
+    },
+    "radio_6": {
+      "sha256": "9496935300ad41823ce568a37445f93b9d100351253a8ba3e5b22dd43a9f5118",
+      "seconds": 6.72,
+      "sample_rate": 24000
+    },
+    "clock_0": {
+      "sha256": "e3ff751ae9a725657736f8cfdfb0f9fbd4d1c48d14c57d26f9b1edaea0c08c6a",
+      "seconds": 3.84,
+      "sample_rate": 24000
+    },
+    "clock_3": {
+      "sha256": "f23bc02f70d4d9760e0ad20f6205c052bfeaca885fc002f5ae5ab5e5153ec895",
+      "seconds": 6.96,
+      "sample_rate": 24000
+    },
+    "clock_5": {
+      "sha256": "4ff69fc1e3d767bc6dc24efb53b414926a374a0f3e440681da4a1ade061fd51d",
+      "seconds": 6.08,
+      "sample_rate": 24000
+    },
+    "frame_0": {
+      "sha256": "d3e08e18c8bc1b0b11050431d30510974932a37fea853edbf1f3561d948ebd7e",
+      "seconds": 6.56,
+      "sample_rate": 24000
+    },
+    "frame_3": {
+      "sha256": "e749b0dbb73958e72f5a6862c5f3e8a44e07dcb7e7d63cbbb5624c7b177ef46c",
+      "seconds": 2.88,
+      "sample_rate": 24000
+    },
+    "frame_7": {
+      "sha256": "9259312ba3fd5e85e0543699035e10d171e1ae4538521f46c8555daab3e659a9",
+      "seconds": 5.36,
+      "sample_rate": 24000
+    },
+    "diary_0": {
+      "sha256": "44647bdda617ccad5fe6091ca0122823f3da1765f89968b51ae882a60e2b9137",
+      "seconds": 6.72,
+      "sample_rate": 24000
+    },
+    "diary_3": {
+      "sha256": "96723d717b9cfa2d797464a3676dd7db91ade302cfcccb2fea11f45d7fb356eb",
+      "seconds": 8.72,
+      "sample_rate": 24000
+    },
+    "diary_8": {
+      "sha256": "20af7a42c2c597e3368cc7c216cf125e9bd25f70c57258a9f7dd963f49a8bf5b",
+      "seconds": 9.44,
+      "sample_rate": 24000
+    },
+    "drawer_0": {
+      "sha256": "4fd537d4de23eae4d3b7bcdf30c2f64b3b0f161024c44f80f31e48c580ba914b",
+      "seconds": 7.92,
+      "sample_rate": 24000
+    },
+    "drawer_3": {
+      "sha256": "191d97badf9f2326740caa008f03f41712c3c8eb7da6ce26e7301357887982c1",
+      "seconds": 4.8,
+      "sample_rate": 24000
+    },
+    "drawer_5": {
+      "sha256": "eeccee8fece02c70646e63ec1f1117dda719e213c02f9dcbaba0808a0d63408f",
+      "seconds": 7.52,
+      "sample_rate": 24000
+    },
+    "music_0": {
+      "sha256": "f2cb84664a3b6588f83b4f648ca11585b4fd9c9c806853975e76c7a1544982c0",
+      "seconds": 9.6,
+      "sample_rate": 24000
+    },
+    "music_3": {
+      "sha256": "fefd5c5b0309481811039bfdedbd61848dc6c1cc899d5b1a8ab17efe97667170",
+      "seconds": 2.4,
+      "sample_rate": 24000
+    },
+    "music_7": {
+      "sha256": "3df005e707cd50f4114435fb1b1b7aa1294d657f0b0bdf91c9deeb79c99436a8",
+      "seconds": 8.4,
+      "sample_rate": 24000
+    },
+    "mirror_0": {
+      "sha256": "3e220da1b4ca3c3932e71c6713d49b768183fb4580b80316e4677b31c70c0cb7",
+      "seconds": 7.28,
+      "sample_rate": 24000
+    },
+    "mirror_3": {
+      "sha256": "6a9caa956f2d297fc39ef952972a419d0e4a6ec28a38b260ec304f187fb15ad0",
+      "seconds": 6.48,
+      "sample_rate": 24000
+    },
+    "mirror_7": {
+      "sha256": "c74d6e836ba09c636c6ff08079099d4927e4b1e0d60555d275df954ad2662b90",
+      "seconds": 5.92,
+      "sample_rate": 24000
+    },
+    "window_0": {
+      "sha256": "3b3c84e686c83421a98a343c6176e2166817c029bf38d0cc2637cb5761896333",
+      "seconds": 8.88,
+      "sample_rate": 24000
+    },
+    "window_3": {
+      "sha256": "2e1f397a0f7f434411f9c7397342c28984ded3136da33c2bc8e8e62ff0aee2e5",
+      "seconds": 8.96,
+      "sample_rate": 24000
+    },
+    "window_4": {
+      "sha256": "175f5f046335c5df5ea2e93ffe134ff9cfac31fa80704feb847548cb2d606613",
+      "seconds": 7.2,
+      "sample_rate": 24000
+    },
+    "latch_0": {
+      "sha256": "deed0c00078f7d8b20616f8f3e1802b620836680bf38bfc55faacb1ee6508de7",
+      "seconds": 10.08,
+      "sample_rate": 24000
+    },
+    "latch_3": {
+      "sha256": "3afe5f6ca45a8881013635f47ad7ec9882855f31090207d4614cd1416493bb08",
+      "seconds": 5.52,
+      "sample_rate": 24000
+    },
+    "latch_6": {
+      "sha256": "03b379fadbf55a4593c4a4fd1ad5a037e909487e5ba829d93ad81bd45952ebb4",
+      "seconds": 10.0,
+      "sample_rate": 24000
+    },
+    "mailbox_0": {
+      "sha256": "82f4c8b57aab59baadd454545fec663bfb2bc88a3039dfd5940ac603692eaa5f",
+      "seconds": 7.28,
+      "sample_rate": 24000
+    },
+    "mailbox_3": {
+      "sha256": "952deb03b847970cd3ddbcaa54cdc7487cd6b6310977c006711b6e832ccd7de1",
+      "seconds": 6.16,
+      "sample_rate": 24000
+    },
+    "mailbox_10": {
+      "sha256": "bd6e258c2f14d8c111f1019f1ea29a27565df78b78e6bf0b25c7d95e27438e32",
+      "seconds": 8.4,
+      "sample_rate": 24000
+    },
+    "recorder_0": {
+      "sha256": "219eb7fd06f6bcc284b4842e9cc317f4f1cac678d91c13b449f9e4f13b71c9c7",
+      "seconds": 9.28,
+      "sample_rate": 24000
+    },
+    "recorder_3": {
+      "sha256": "a29186ab3f66f485a9a16947d56b5d2e38e66a13be638ff4ee7b1d1830a25df9",
+      "seconds": 9.92,
+      "sample_rate": 24000
+    },
+    "recorder_7": {
+      "sha256": "386b6957a8d2c78cd1258cf6b46b9212c08ea78efc1791331031b8c3ccf17c46",
+      "seconds": 5.44,
+      "sample_rate": 24000
+    },
+    "final_0": {
+      "sha256": "1e90471143299fe04803ac2ba87b91a2d2f98b7e56ccef2ff76a696d5f9669fc",
+      "seconds": 8.64,
+      "sample_rate": 24000
+    },
+    "final_1": {
+      "sha256": "fdd687e6337e006ba0ecda9641e20afc24346c322000aa6015e7ead3be39632b",
+      "seconds": 8.56,
+      "sample_rate": 24000
+    },
+    "final_2": {
+      "sha256": "1271ced01a16e830432298ca74f8adc9ca94f4e945df81464b47bbebfdffefc0",
+      "seconds": 9.04,
+      "sample_rate": 24000
+    },
+    "final_3": {
+      "sha256": "ccd3ea01743064e9f72a3b3dac041061552a1ef0bd2068804c512d64fdd7d5cf",
+      "seconds": 6.48,
+      "sample_rate": 24000
+    },
+    "final_4": {
+      "sha256": "88cd670f3cf38e00dac400e7b4235193ea2383c6a61b4781adb35bf26fcaeb38",
+      "seconds": 10.96,
+      "sample_rate": 24000
+    },
+    "good_0": {
+      "sha256": "b6eb6d461446e756370e386ff384b31ae77bb09fb9d33e4bb2cee6765632082d",
+      "seconds": 12.08,
+      "sample_rate": 24000
+    },
+    "good_1": {
+      "sha256": "e209a8aa3d922f3ccd5b84d98c427564144544a57f58a51d5b3c65cd7f65ce76",
+      "seconds": 4.72,
+      "sample_rate": 24000
+    },
+    "good_2": {
+      "sha256": "f2fde07ca41017e828c6ccf0c962a0cd59c4ced347109f0382d62d30fc85fecb",
+      "seconds": 13.52,
+      "sample_rate": 24000
+    },
+    "good_3": {
+      "sha256": "0b3029cea8955b87e20ed1f45a8af75208e0c9aec0b1d83ca1a06b6dd93bb1f6",
+      "seconds": 2.777,
+      "sample_rate": 24000
+    },
+    "good_4": {
+      "sha256": "dd36dd5f016ed8eb4959286135944f72a6906d22e730cab18676b0c1621c67ed",
+      "seconds": 11.76,
+      "sample_rate": 24000
+    },
+    "bad_0": {
+      "sha256": "6f097e8597f9e3c2d3b1129311c1e048404e6cf8f408a49811472249889f2118",
+      "seconds": 10.32,
+      "sample_rate": 24000
+    },
+    "bad_1": {
+      "sha256": "127481f54debf2c7b468016cc3012806939c7a5f85c8dd72756d881285400da4",
+      "seconds": 15.04,
+      "sample_rate": 24000
+    },
+    "bad_2": {
+      "sha256": "af44c17cf5d461f9f588a89e0e6d60eac7f33b2aaf8fb8ed87b7f92dfdcb1b5b",
+      "seconds": 7.36,
+      "sample_rate": 24000
+    },
+    "bad_3": {
+      "sha256": "1d0a80dfd8c36fc9327b4b6bb1b576d91e8c32630ad95f7fe110b5090180b3cb",
+      "seconds": 8.48,
+      "sample_rate": 24000
+    },
+    "bad_4": {
+      "sha256": "981e8f4e9bba010c581d68700d05cf7e1335d124d14b12edddb37cab37f526db",
+      "seconds": 3.2,
+      "sample_rate": 24000
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.godot/
+.runtime/
+tools/godot/
+tools/*.zip
+build/
+*.tmp
+assets/voice/
+export_templates/
+feature_profiles/
+script_templates/
+text_editor_themes/
+__pycache__/
+*.pyc
